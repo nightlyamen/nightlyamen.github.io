@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nightlyamen.github.io/sitemap.xml
